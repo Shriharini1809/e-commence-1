@@ -83,7 +83,7 @@ html{
 
 /*-----navbar bottom start----*/
 .slider{
-    background-image:url(/img/brick-wall-texture.jpg) ;
+    background-image:url(./img/brick-wall-texture.jpg) ;
     object-fit: contain;
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0 90%);
     overflow: hidden;

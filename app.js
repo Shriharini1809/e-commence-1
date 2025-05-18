@@ -14,7 +14,7 @@ const products=[
             },
             {
                 code:"darkblue",
-                img:"/img/air2.png",
+                img:"./img/air2.png",
             },
         ],
     },
@@ -44,7 +44,7 @@ const products=[
             },
             {
                 code:"green",
-                img:"/img/blazer2.png",
+                img:"./img/blazer2.png",
             },
         ],
     },
@@ -59,7 +59,7 @@ const products=[
             },
             {
                 code:"lightgray",
-                img:"/img/crater2.png",
+                img:"./img/crater2.png",
             },
         ],
     },
@@ -74,7 +74,7 @@ const products=[
             },
             {
                 code:"black",
-                img:"/img/hippie2.png",
+                img:"./img/hippie2.png",
             },
         ],
     },
